@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://github.com/nikpottbecker/newsroom-control/tree/main/wiki
+    about: Check setup guides and troubleshooting before opening an issue.
+  - name: Security report
+    url: https://github.com/nikpottbecker/newsroom-control/security/advisories/new
+    about: Report vulnerabilities privately.

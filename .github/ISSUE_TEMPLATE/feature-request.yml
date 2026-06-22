@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest an improvement for newsroom workflows
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Newsroom workflow
+      description: What are you trying to achieve during a live production?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Current workaround
+

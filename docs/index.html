@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Newsroom Control — Native newsroom graphics and playback for OBS Studio</title>
+  <meta name="description" content="Newsroom Control is an open-source native OBS Studio plugin for newsroom graphics, VLC playback, tickers, lower thirds, and broadcast transitions.">
+  <meta name="keywords" content="OBS Studio plugin, newsroom graphics, OBS lower thirds, OBS ticker, broadcast graphics, VLC playout, live news production">
+  <meta name="author" content="Newsroom Control Contributors">
+  <meta name="theme-color" content="#07111f">
+  <link rel="canonical" href="https://nikpottbecker.github.io/newsroom-control/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Newsroom Control for OBS Studio">
+  <meta property="og:description" content="Run newsroom graphics, playback, tickers, and broadcast transitions inside OBS.">
+  <meta property="og:url" content="https://nikpottbecker.github.io/newsroom-control/">
+  <meta property="og:image" content="https://nikpottbecker.github.io/newsroom-control/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Newsroom Control for OBS Studio">
+  <meta name="twitter:description" content="Native newsroom graphics, playback, and transitions for OBS Studio.">
+  <meta name="twitter:image" content="https://nikpottbecker.github.io/newsroom-control/assets/og-image.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Newsroom Control","applicationCategory":"MultimediaApplication","operatingSystem":"Windows 10, Windows 11","softwareRequirements":"OBS Studio 31 or newer with Browser and VLC sources","description":"Open-source native OBS Studio plugin for newsroom graphics, VLC playback, tickers, lower thirds, and broadcast transitions.","url":"https://nikpottbecker.github.io/newsroom-control/","downloadUrl":"https://github.com/nikpottbecker/newsroom-control/releases","license":"https://www.gnu.org/licenses/old-licenses/gpl-2.0.html","isAccessibleForFree":true,"softwareVersion":"0.1.0-beta1","author":{"@type":"Organization","name":"Newsroom Control Contributors"}}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Newsroom Control home"><strong>NEWS<span>ROOM</span></strong><small>CONTROL</small></a>
+    <nav aria-label="Primary navigation"><a href="#features">Features</a><a href="#docs">Docs</a><a href="https://github.com/nikpottbecker/newsroom-control">GitHub</a></nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <h1>Run your newsroom<br>inside OBS.</h1>
+        <p>Native playback, live graphics, tickers, source attribution, and broadcast transitions for small news teams and live channels.</p>
+        <div class="actions"><a class="button primary" href="https://github.com/nikpottbecker/newsroom-control">View on GitHub</a><a class="button" href="#docs">Read the docs</a></div>
+        <ul class="signals"><li>Open source</li><li>Native OBS dock</li><li>No external server</li></ul>
+      </div>
+      <figure class="product-frame"><div class="frame-bar"><span>NEWSROOM CONTROL</span><span class="connected">● OBS CONNECTED</span></div><img src="assets/control-preview.jpg" alt="Newsroom Control graphics panel showing templates, editable text fields, and a lower-third preview" width="1200" height="800"><figcaption>Development preview — the native plugin is currently in beta.</figcaption></figure>
+      <div class="hero-line" aria-hidden="true"></div>
+    </section>
+
+    <section class="features section" id="features">
+      <header class="section-heading"><h2>Everything you need. Inside OBS.</h2><p>One focused control surface for the moments that matter on air.</p></header>
+      <div class="feature-rail">
+        <article><span class="feature-icon">▶</span><h3>Playback</h3><p>Cue video and audio packages through VLC sources, preview them in Studio Mode, and take them to program.</p><ul><li>Folder-based rundowns</li><li>Cue and take workflow</li><li>Native media controls</li></ul></article>
+        <article><span class="feature-icon">T</span><h3>Live Graphics</h3><p>Control lower thirds, breaking-news straps, tickers, and source attribution from a native dock.</p><ul><li>Template-driven graphics</li><li>Live text updates</li><li>Safe-area-aware output</li></ul></article>
+        <article><span class="feature-icon slash">╱</span><h3>Transitions</h3><p>Switch with a blue signature stinger, a red breaking-news stinger, or a clean broadcast fade.</p><ul><li>Transparent WebM stingers</li><li>Frame-safe transition point</li><li>Consistent visual language</li></ul></article>
+      </div>
+    </section>
+
+    <section class="showcase section" aria-labelledby="showcase-title">
+      <div><header class="section-heading"><h2 id="showcase-title">Graphics that read on air.</h2><p>Clear hierarchy, restrained motion, and sources that remain visible without fighting the picture.</p></header><div class="mini-grid"><span>Lower thirds</span><span>Breaking news</span><span>Continuous ticker</span><span>Source attribution</span></div></div>
+      <figure><img src="assets/obs-output.jpg" alt="Newsroom Control lower third rendered over an OBS standby scene" width="960" height="540"></figure>
+    </section>
+
+    <section class="workflow section" aria-labelledby="workflow-title">
+      <header class="section-heading"><h2 id="workflow-title">Built for live. Simple to run.</h2></header>
+      <ol><li><span>01</span><h3>Cue</h3><p>Select a clip or prepare a graphic while program remains untouched.</p></li><li><span>02</span><h3>Take</h3><p>Send the prepared item to program with the transition you selected.</p></li><li><span>03</span><h3>On air</h3><p>Keep status visible and make updates without leaving OBS.</p></li></ol>
+    </section>
+
+    <section class="compat section"><div class="windows-mark" aria-hidden="true">⊞</div><div><strong>Windows x64</strong><span>OBS Studio 31+</span></div><div class="beta"><strong>Newsroom Control is in beta.</strong><span>Source preview — expect breaking changes while installer builds and on-air testing mature.</span></div><a class="button" href="https://github.com/nikpottbecker/newsroom-control">Follow development</a></section>
+
+    <section class="docs section" id="docs">
+      <div><header class="section-heading"><h2>Documentation</h2><p>Practical guides for installation, graphics, playback, and troubleshooting.</p></header><nav class="docs-links" aria-label="Documentation"><a href="https://github.com/nikpottbecker/newsroom-control/blob/main/wiki/Quickstart.md"><strong>Quickstart</strong><span>Get from installation to your first graphic.</span></a><a href="https://github.com/nikpottbecker/newsroom-control/blob/main/wiki/Graphics-Guide.md"><strong>Graphics guide</strong><span>Lower thirds, tickers, and source attribution.</span></a><a href="https://github.com/nikpottbecker/newsroom-control/blob/main/wiki/Playback-Guide.md"><strong>Playback guide</strong><span>Cue, preview, take, and media folders.</span></a><a href="https://github.com/nikpottbecker/newsroom-control/blob/main/wiki/Troubleshooting.md"><strong>Troubleshooting</strong><span>Common fixes and diagnostic checks.</span></a></nav></div>
+      <pre aria-label="Example graphics state"><code>{
+  "template": "lower",
+  "headline": "NEWSROOM CONTROL",
+  "subline": "Live graphics inside OBS",
+  "source": "NEWSROOM",
+  "visible": true
+}</code></pre>
+    </section>
+
+    <section class="faq section" aria-labelledby="faq-title"><header class="section-heading"><h2 id="faq-title">Frequently asked questions</h2></header><details><summary>Is Newsroom Control free?</summary><p>Yes. The project is open source under GPL-2.0-or-later.</p></details><details><summary>Is it ready for critical on-air use?</summary><p>Not yet. The current release is a beta source preview. Test every workflow in a rehearsal collection before production.</p></details><details><summary>What versions of OBS are supported?</summary><p>The first beta targets Windows x64 and OBS Studio 31 or newer, with Browser and VLC sources installed.</p></details><details><summary>Where can I report a problem?</summary><p>Use the project’s GitHub Issues page and include your OBS version, logs, and clear reproduction steps.</p></details></section>
+  </main>
+
+  <footer><a class="brand" href="#top"><strong>NEWS<span>ROOM</span></strong><small>CONTROL</small></a><p>Open-source newsroom control for OBS Studio.</p><nav><a href="https://github.com/nikpottbecker/newsroom-control">Repository</a><a href="https://github.com/nikpottbecker/newsroom-control/issues">Issues</a><a href="https://github.com/nikpottbecker/newsroom-control/blob/main/LICENSE">GPL-2.0-or-later</a></nav><small>© 2026 Newsroom Control contributors.</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
